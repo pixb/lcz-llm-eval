@@ -1,4 +1,6 @@
-# lcz LLM Eval
+<img src="docs/banner.jpg" alt="lcz LLM Eval — 面向大模型 Agent 的提示词评测" width="100%">
+
+<h1><img src="docs/logo.png" alt="lcz logo" width="28" valign="middle"> lcz LLM Eval</h1>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Cases](https://img.shields.io/badge/cases-5-blue.svg?style=flat-square)](cases/)
@@ -28,6 +30,9 @@ lcz-llm-eval/
 ├── CONTRIBUTING.md                 # 贡献指南
 ├── LICENSE                         # MIT 许可证
 ├── .gitignore                      # 忽略 results/
+├── docs/                           # 文档配图
+│   ├── banner.jpg                  # 项目 banner
+│   └── logo.png                    # 网站图标
 ├── cases/                          # 测试案例：每个案例一个 txt 文件
 │   ├── 001_bagua_webpage.txt       # 提示词：生成一个网页表达中国传统八卦文化
 │   ├── 002_svg_schrodinger_cat.txt # 提示词：生成SVG表达薛定谔的猫思想实验
